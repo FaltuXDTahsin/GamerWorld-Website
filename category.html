@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Category — GamerWorld</title>
+<meta name="description" content="Browse posts by category on GamerWorld." />
+<meta name="theme-color" content="#2563eb" />
+<link rel="canonical" href="./category.html" />
+<link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Ctext x='16' y='21' font-family='Arial' font-size='16' font-weight='bold' fill='white' text-anchor='middle'%3EG%3C/text%3E%3C/svg%3E" />
+<link rel="stylesheet" href="css/style.css" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="./" class="brand"><span class="brand-mark">G</span><span class="brand-name">Gamer<span class="accent">World</span></span></a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="./">Home</a>
+      <a href="./category.html?cat=minecraft">Minecraft</a>
+      <a href="./category.html?cat=blood-strike">Blood Strike</a>
+      <a href="./category.html?cat=gta-6">GTA 6</a>
+      <a href="./category.html?cat=news">News</a>
+      <a href="./search.html">Search</a>
+    </nav>
+    <div class="header-actions">
+      <form class="header-search" action="./search.html" method="get">
+        <input type="search" name="q" placeholder="Search…" aria-label="Search" />
+        <button type="submit" aria-label="Submit search">⌕</button>
+      </form>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main class="container section">
+  <div class="section-head">
+    <h2 id="cat-title">Category</h2>
+    <span class="chip" id="cat-count"></span>
+  </div>
+  <div id="cat-posts" class="grid post-grid" aria-live="polite"><p class="loading">Loading…</p></div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand"><a href="./" class="brand"><span class="brand-mark">G</span><span class="brand-name">Gamer<span class="accent">World</span></span></a></div>
+    <div class="footer-meta"><p>© <span id="year"></span> GamerWorld.</p></div>
+  </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/content.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/category.js"></script>
+</body>
+</html>

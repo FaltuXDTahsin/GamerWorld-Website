@@ -1,0 +1,5 @@
+# Allow everything public; search results are excluded via meta robots tag.
+User-agent: *
+Allow: /
+
+Sitemap: sitemap.xml
